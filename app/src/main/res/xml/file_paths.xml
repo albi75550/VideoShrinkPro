@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="compressed_cache" path="compressed/" />
+    <files-path name="compressed_files" path="compressed/" />
+    <external-path name="external_movies" path="Movies/" />
+    <external-path name="external_music" path="Music/" />
+    <external-path name="external_pictures" path="Pictures/" />
+    <external-path name="external_dcim" path="DCIM/" />
+</paths>

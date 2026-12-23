@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer film/video rounded frame -->
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M34,30h40c4.4,0 8,3.6 8,8v32c0,4.4 -3.6,8 -8,8H34c-4.4,0 -8,-3.6 -8,-8V38C26,33.6 29.6,30 34,30z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M36,36h36c2.2,0 4,1.8 4,4v28c0,2.2 -1.8,4 -4,4H36c-2.2,0 -4,-1.8 -4,-4V40C32,37.8 33.8,36 36,36z" />
+    <!-- Play triangle inside -->
+    <path
+        android:fillColor="#2DD4BF"
+        android:pathData="M48,45l16,9l-16,9z" />
+    <!-- Inward compression chevrons (top-left & bottom-right) -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M21,25l7,0l0,-7l4,0l0,11l-11,0z" />
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M87,83l-7,0l0,7l-4,0l0,-11l11,0z" />
+</vector>
